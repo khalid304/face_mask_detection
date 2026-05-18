@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Dataset
+with_mask/
+without_mask/
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Temp
+*.log
